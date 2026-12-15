@@ -1,7 +1,7 @@
 import { useParams } from "react-router";
 import { data } from "../data";
 import { UnitCard } from "../components/UnitCard";
-import { Card, Empty, Facts, PageHeader, SLink, SectionTitle, TierBadge } from "../components/ui";
+import { Card, Empty, Facts, PageHeader, Provenance, SLink, SectionTitle, TierBadge } from "../components/ui";
 import { filterUnits } from "../logic/filters";
 import { rankUnits } from "../logic/scoring";
 import { useApp } from "../state/AppState";
@@ -23,6 +23,7 @@ export default function CommunityDetail() {
       <Card className="p-4">
         <p className="text-sm leading-relaxed text-slate-700">{c.tenYearBeta}</p>
         <p className="mt-2 text-xs text-slate-500">{c.priceCeilingVerify}</p>
+        <Provenance updatedAt={c.updatedAt} sources={c.sources} />
       </Card>
 
       <SectionTitle>户号（{units.length}）</SectionTitle>

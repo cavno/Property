@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { dataMeta, data } from "../data";
+import { data, dataUpdatedAt } from "../data";
 import { FilterBar } from "../components/Filters";
 import { UnitCard } from "../components/UnitCard";
 import { WeightPanel } from "../components/WeightPanel";
@@ -17,7 +17,7 @@ export default function Home() {
     <>
       <PageHeader
         title="深圳置业决策"
-        subtitle={`${data.zones.length} 片区 · ${data.schools.length} 学区 · ${data.communities.length} 楼盘 · ${data.units.length} 户号 · 数据 ${dataMeta.dataAsOf}`}
+        subtitle={`${data.zones.length} 片区 · ${data.schools.length} 学区 · ${data.communities.length} 楼盘 · ${data.units.length} 户号 · 数据更新于 ${dataUpdatedAt}`}
         right={
           <SLink to="/glossary" className="shrink-0 rounded-lg bg-white px-2.5 py-1 text-xs text-slate-600 ring-1 ring-slate-200">
             📖 看房百科

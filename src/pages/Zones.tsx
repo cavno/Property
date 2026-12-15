@@ -2,7 +2,7 @@ import { useParams } from "react-router";
 import { data, resilienceLaws } from "../data";
 import { ResilienceChart } from "../components/Charts";
 import { CommunityCard } from "../components/CommunityCard";
-import { Card, Empty, PageHeader, SLink, SectionTitle } from "../components/ui";
+import { Card, Empty, PageHeader, Provenance, SLink, SectionTitle } from "../components/ui";
 
 export function Zones() {
   return (
@@ -59,6 +59,7 @@ export function ZoneDetail() {
             <span className="text-slate-600">{h.text}</span>
           </p>
         ))}
+        <Provenance updatedAt={z.updatedAt} sources={z.sources} />
       </Card>
       {communities.some((c) => !c.isNewBuild) && (
         <>

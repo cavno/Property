@@ -110,3 +110,25 @@ export function Empty({ children }: { children: ReactNode }) {
 
 /** 去掉文案开头的 emoji 装饰，列表里更干净 */
 export const plain = (s: string) => s.replace(/^[\p{Extended_Pictographic}️\s★]+/u, "").trim();
+
+/** 数据来源与更新时间（AI 引擎写入） */
+export function Provenance({ updatedAt, sources }: { updatedAt?: string; sources?: string[] }) {
+  if (!updatedAt && !sources?.length) return null;
+  return (
+    <div className="mt-2 text-[11px] text-slate-400">
+      {updatedAt && <span>更新于 {updatedAt}</span>}
+      {sources?.map((s, i) => (
+        <span key={i}>
+          {" · "}
+          {/^https?:\/\//.test(s) ? (
+            <a href={s} target="_blank" rel="noreferrer" className="underline hover:text-indigo-600">
+              来源{i + 1}
+            </a>
+          ) : (
+            s
+          )}
+        </span>
+      ))}
+    </div>
+  );
+}

@@ -1,7 +1,7 @@
 // 新版筛选/评分 与 V12 原版逐条对照
 import { describe, expect, it } from "vitest";
 import { data } from "../src/data";
-import { FILTERS, MAX_PRICE, defaultFilters, filterCommunities, filterUnits, staticOptions, buildingKey, type Filters } from "../src/logic/filters";
+import { FILTERS, MAX_PRICE, defaultFilters, filterCommunities, filterUnits, optionsFor, buildingKey, type Filters } from "../src/logic/filters";
 import { defaultWeights, rankUnits, topPicks, type Weights } from "../src/logic/scoring";
 import { runV12 } from "./v12-oracle";
 
@@ -45,7 +45,7 @@ describe("与 V12 原版结果一致", () => {
       const opts =
         def.key === "project" ? data.communities.map((c) => c.id)
         : def.key === "building" ? [...new Set(data.units.map(buildingKey))]
-        : staticOptions(def).map((o) => o.value);
+        : optionsFor(def, { sel: {}, maxPrice: MAX_PRICE.max }, data).map((o) => o.value);
       for (const v of opts) compare({ sel: { [def.key]: [v] }, maxPrice: MAX_PRICE.max }, defaultWeights());
     }
   });
@@ -60,7 +60,7 @@ describe("与 V12 原版结果一致", () => {
         const opts =
           def.key === "project" ? data.communities.map((c) => c.id)
           : def.key === "building" ? [...new Set(data.units.map(buildingKey))]
-          : staticOptions(def).map((o) => o.value);
+          : optionsFor(def, { sel: {}, maxPrice: MAX_PRICE.max }, data).map((o) => o.value);
         const n = 1 + Math.floor(r() * 2);
         sel[def.key] = [...new Set(Array.from({ length: n }, () => pick(opts)))];
       }

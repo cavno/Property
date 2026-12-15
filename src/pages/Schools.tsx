@@ -2,7 +2,7 @@ import { useParams } from "react-router";
 import { data } from "../data";
 import { SchoolRatesChart, SchoolTrendChart } from "../components/Charts";
 import { CommunityCard } from "../components/CommunityCard";
-import { Card, Empty, Facts, PageHeader, SLink, SectionTitle, TierBadge } from "../components/ui";
+import { Card, Empty, Facts, PageHeader, Provenance, SLink, SectionTitle, TierBadge } from "../components/ui";
 
 const sorted = () => [...data.schools].sort((a, b) => b.publicHighRate - a.publicHighRate);
 
@@ -69,6 +69,7 @@ export function SchoolDetail() {
           <Metric label="十大率" value={`${s.top10Rate}%`} />
           <Metric label="四大率" value={`${s.top4Rate}%`} />
         </div>
+        <Provenance updatedAt={s.updatedAt} sources={s.sources} />
       </Card>
       <SectionTitle>详细指标</SectionTitle>
       <Card className="p-4">
