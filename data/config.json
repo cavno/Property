@@ -1,0 +1,512 @@
+{
+  "_meta": {
+    "source": "legacy/V12.html",
+    "extractedAt": "2026-12-15",
+    "dataAsOf": "2026"
+  },
+  "weights": [
+    {
+      "key": "edu",
+      "label": "🎓 小初学位硬核力（公办率/四大十大率/积分安全垫）",
+      "min": 5,
+      "max": 50,
+      "default": 25
+    },
+    {
+      "key": "quiet",
+      "label": "🔇 微观静谧度（距主干道米数/无铁路高架/无底商油烟）",
+      "min": 5,
+      "max": 45,
+      "default": 20
+    },
+    {
+      "key": "commute",
+      "label": "🚇 地铁站步行米数 & 太太至贝尔路站通勤",
+      "min": 5,
+      "max": 45,
+      "default": 20
+    },
+    {
+      "key": "space",
+      "label": "📐 微观户型实得面积 & 厅型格局(双卫/横厅/双龙抱珠)",
+      "min": 5,
+      "max": 40,
+      "default": 15
+    },
+    {
+      "key": "comm",
+      "label": "🏘️ 0回迁/远城中村/低密车位 & 山姆/万象汇/菜场配套",
+      "min": 5,
+      "max": 40,
+      "default": 10
+    },
+    {
+      "key": "asset",
+      "label": "🛡️ 板块十年Beta天花板 & 2021-2026历史抗跌性",
+      "min": 5,
+      "max": 40,
+      "default": 10
+    }
+  ],
+  "filterOptions": {
+    "macroZoneFilter": [
+      {
+        "value": "ALL",
+        "label": "全部五大片区 (25盘)"
+      },
+      {
+        "value": "坂田片区",
+        "label": "坂田片区 (4盘)"
+      },
+      {
+        "value": "水径/石芽岭",
+        "label": "水径/石芽岭 (4盘)"
+      },
+      {
+        "value": "布吉百鸽笼",
+        "label": "布吉百鸽笼 (4盘)"
+      },
+      {
+        "value": "龙岗大运",
+        "label": "龙岗大运 (8盘)"
+      },
+      {
+        "value": "福田景田",
+        "label": "★ 福田景田 (5盘·福外本部/反向通勤)"
+      }
+    ],
+    "macroNewOldFilter": [
+      {
+        "value": "ALL",
+        "label": "全部 (新房 + 二手)"
+      },
+      {
+        "value": "NEW",
+        "label": "仅看 新房/准现房 (7盘)"
+      },
+      {
+        "value": "SECOND",
+        "label": "仅看 成熟二手现房 (18盘)"
+      }
+    ],
+    "macroRegFilter": [
+      {
+        "value": "ALL",
+        "label": "全部建筑代际 (第3代→第0代)"
+      },
+      {
+        "value": "GEN3",
+        "label": "第3代·2024二批新规 (实得率93~98%)"
+      },
+      {
+        "value": "GEN2",
+        "label": "第2代·2023首批新规 (实得率86~90%)"
+      },
+      {
+        "value": "GEN1",
+        "label": "第1代·2014-2022传统规 (实得率80~84%)"
+      },
+      {
+        "value": "GEN0",
+        "label": "第0代·2014前高赠送老规 (实得率84~88%)"
+      }
+    ],
+    "macroPurityFilter": [
+      {
+        "value": "ALL",
+        "label": "全部产权结构"
+      },
+      {
+        "value": "PURE_ZERO",
+        "label": "★ 全盘0回迁+0保障 (纯招拍挂)"
+      },
+      {
+        "value": "NO_RESETTLE",
+        "label": "全盘0村民回迁房 (净地开发)"
+      },
+      {
+        "value": "CLEAN_PHASE",
+        "label": "主力期数0回迁纯商品房 (S/A级)"
+      }
+    ],
+    "macroVillageFilter": [
+      {
+        "value": "ALL",
+        "label": "全部城中村距离"
+      },
+      {
+        "value": "S",
+        "label": "★ S级·远离城中村(>500m零民房)"
+      },
+      {
+        "value": "A",
+        "label": "A级及以上·山体/宽路隔离(不穿村)"
+      }
+    ],
+    "macroCommFilter": [
+      {
+        "value": "ALL",
+        "label": "全部商业能级"
+      },
+      {
+        "value": "S_MALL",
+        "label": "★ 下楼即山姆/万象汇/大运天地/MALL"
+      },
+      {
+        "value": "SAM_WALK",
+        "label": "步行可达山姆会员店实体店"
+      },
+      {
+        "value": "PURE_PODIUM",
+        "label": "纯住宅架空层无餐饮底商扰民"
+      }
+    ],
+    "macroMetroDistFilter": [
+      {
+        "value": "9999",
+        "label": "全部步行距离 (150m~650m)"
+      },
+      {
+        "value": "350",
+        "label": "★ ≤350米 (地铁上盖/步行≤5分钟)"
+      },
+      {
+        "value": "450",
+        "label": "≤450米 (黄金步行圈/步行≤6分钟)"
+      },
+      {
+        "value": "550",
+        "label": "≤550米 (舒适步行圈/步行≤7分钟)"
+      }
+    ],
+    "macroDensityFilter": [
+      {
+        "value": "ALL",
+        "label": "全部密度等级"
+      },
+      {
+        "value": "LOW",
+        "label": "低密舒居 (容积率≤3.8)"
+      },
+      {
+        "value": "MID",
+        "label": "中低密 (容积率≤4.8)"
+      }
+    ],
+    "macroParkingFilter": [
+      {
+        "value": "ALL",
+        "label": "全部车位比"
+      },
+      {
+        "value": "1.0",
+        "label": "车位达标 (≥1:1.0)"
+      },
+      {
+        "value": "1.1",
+        "label": "车位充裕 (≥1:1.1)"
+      }
+    ],
+    "macroTierFilter": [
+      {
+        "value": "ALL",
+        "label": "全部产品定位"
+      },
+      {
+        "value": "品质改善",
+        "label": "品质改善 / 终极改善"
+      },
+      {
+        "value": "主流刚改",
+        "label": "主流刚改 (高性价比)"
+      },
+      {
+        "value": "刚需上车",
+        "label": "刚需上车"
+      }
+    ],
+    "macroSchoolRateFilter": [
+      {
+        "value": "0",
+        "label": "全部学区 (61%~81.5%)"
+      },
+      {
+        "value": "72",
+        "label": "≥ 72% (第一梯队名校)"
+      },
+      {
+        "value": "76",
+        "label": "≥ 76% (顶尖王牌初中)"
+      }
+    ],
+    "macroResilienceFilter": [
+      {
+        "value": "ALL",
+        "label": "全部抗跌表现"
+      },
+      {
+        "value": "HIGH",
+        "label": "强抗跌 (回撤≤23%或新规折让)"
+      },
+      {
+        "value": "MID",
+        "label": "稳健及以上 (回撤≤27%)"
+      }
+    ],
+    "macroFloorFilter": [
+      {
+        "value": "ALL",
+        "label": "全部楼层高度 (18~48层)"
+      },
+      {
+        "value": "LOW_MID",
+        "label": "★ 严避超高层：≤33层标准高层/小高层"
+      },
+      {
+        "value": "SEMI_HIGH",
+        "label": "34~42层准超高层"
+      },
+      {
+        "value": "SUPER_HIGH",
+        "label": "≥43层超高层 (43~48层)"
+      }
+    ],
+    "macroElevatorFilter": [
+      {
+        "value": "ALL",
+        "label": "全部梯户比"
+      },
+      {
+        "value": "COMFORT",
+        "label": "★ 舒适候梯：1梯2户 / 2梯3户 / 2梯4户"
+      },
+      {
+        "value": "BALANCE",
+        "label": "平衡候梯：2梯5户 / 3梯4户"
+      },
+      {
+        "value": "DENSE",
+        "label": "高密候梯：3梯5户 / 3梯6户"
+      }
+    ],
+    "macroSchoolTierFilter": [
+      {
+        "value": "ALL",
+        "label": "全部网评学区梯队 (T1~T2)"
+      },
+      {
+        "value": "DUAL_T1",
+        "label": "★ 双T1满配 (小学T1顶尖 + 初中T1王牌)"
+      },
+      {
+        "value": "T1_TOP",
+        "label": "🏆 T1 第一梯队名校 (深中/福外/深实验/南师大)"
+      },
+      {
+        "value": "T1_5_STRONG",
+        "label": "🌟 T1.5 准一梯队强校 (华附/港中大/科外/贤义)"
+      },
+      {
+        "value": "T0_BAIHE",
+        "label": "🔥 含T0百合外国语/春蕾特殊冲刺圈 (百鸽笼)"
+      },
+      {
+        "value": "T2_SOLID",
+        "label": "🛡️ T2 第二梯队稳健中上 (深大附坂田/石芽岭)"
+      }
+    ],
+    "filterProject": [
+      {
+        "value": "ALL",
+        "label": "全部入围楼盘"
+      }
+    ],
+    "filterBuilding": [
+      {
+        "value": "ALL",
+        "label": "全部楼栋"
+      }
+    ],
+    "filterLayout": [
+      {
+        "value": "ALL",
+        "label": "全部规格 (三房/四房全系)"
+      },
+      {
+        "value": "4室2厅3卫",
+        "label": "仅看 4室2厅3卫 (双套房奢阔四房)"
+      },
+      {
+        "value": "4室2厅2卫",
+        "label": "仅看 4室2厅2卫 (二胎一步到位标准四房)"
+      },
+      {
+        "value": "3+1室2厅2卫",
+        "label": "仅看 3+1室2厅2卫 (高拓多一房/书房)"
+      },
+      {
+        "value": "3室2厅2卫",
+        "label": "仅看 3室2厅2卫 (二胎主力标配)"
+      },
+      {
+        "value": "3室2厅1卫",
+        "label": "仅看 3室2厅1卫 (高性价比紧凑上车)"
+      }
+    ],
+    "filterStructure": [
+      {
+        "value": "ALL",
+        "label": "全部厅型流派"
+      },
+      {
+        "value": "大横厅·LDKB一体",
+        "label": "大横厅·LDKB一体"
+      },
+      {
+        "value": "竖厅·动静分区",
+        "label": "竖厅·动静分区"
+      },
+      {
+        "value": "双龙抱珠·零走廊",
+        "label": "双龙抱珠·零走廊"
+      },
+      {
+        "value": "南北通透·板式",
+        "label": "南北通透·板式"
+      },
+      {
+        "value": "三开间朝南",
+        "label": "三开间朝南"
+      }
+    ],
+    "filterOrientation": [
+      {
+        "value": "VALID_SOUTH",
+        "label": "全部南向 (正南/东南/西南)"
+      },
+      {
+        "value": "正南",
+        "label": "仅看 正南"
+      },
+      {
+        "value": "东南",
+        "label": "仅看 东南"
+      },
+      {
+        "value": "西南",
+        "label": "仅看 西南"
+      }
+    ],
+    "filterNoise": [
+      {
+        "value": "ALL",
+        "label": "显示全部声学等级 (含主干道警示)"
+      },
+      {
+        "value": "NO_MAIN",
+        "label": "★ 严避主干道/铁路直冲 (内园+支路)",
+        "default": true
+      },
+      {
+        "value": "ABSOLUTE_QUIET",
+        "label": "🔇 S级真极致静谧 (内园且距干道/高架>180m)"
+      },
+      {
+        "value": "INNER_CANYON_ECHO",
+        "label": "🔉 A-级围合内园 (距干道110~170m轻微混响)"
+      },
+      {
+        "value": "SUB_ROAD",
+        "label": "🚗 B级临生活辅路/支路"
+      },
+      {
+        "value": "MAIN_ROAD",
+        "label": "⚠️ C级直面主干道/高架/铁路 (避坑警示)"
+      }
+    ],
+    "filterUsableRate": [
+      {
+        "value": "0",
+        "label": "不限得房率 (80%~98%)"
+      },
+      {
+        "value": "83",
+        "label": "≥ 83% (高拓/次新)"
+      },
+      {
+        "value": "86",
+        "label": "≥ 86% (新规/高偷面积)"
+      },
+      {
+        "value": "93",
+        "label": "≥ 93% (2024二批新规)"
+      }
+    ],
+    "filterCommute": [
+      {
+        "value": "ALL",
+        "label": "全部时长 (10~56分钟)"
+      },
+      {
+        "value": "20",
+        "label": "≤20分钟 (坂田0换乘)"
+      },
+      {
+        "value": "30",
+        "label": "≤30分钟 (坂田+水径+百鸽笼)"
+      },
+      {
+        "value": "45",
+        "label": "≤45分钟 (含石芽岭/大运快线)"
+      }
+    ],
+    "filterPriceBracket": [
+      {
+        "value": "ALL",
+        "label": "全部总价 (195~1500万)"
+      },
+      {
+        "value": "0-320",
+        "label": "320万以内 (刚需上车)"
+      },
+      {
+        "value": "320-380",
+        "label": "320万 ~ 380万 (高性价比三房)"
+      },
+      {
+        "value": "380-450",
+        "label": "380万 ~ 450万 (主力品质三房两卫)"
+      },
+      {
+        "value": "450-550",
+        "label": "450万 ~ 550万 (核心名校三房/刚改四房)"
+      },
+      {
+        "value": "550-780",
+        "label": "550万 ~ 780万 (大运玖章/景田三房/阔绰四房)"
+      },
+      {
+        "value": "780-1500",
+        "label": "780万以上 (福田景田改善/四房顶豪)"
+      }
+    ],
+    "filterBldgSpec": [
+      {
+        "value": "ALL",
+        "label": "全部本栋规格"
+      },
+      {
+        "value": "NO_SUPER_2T4",
+        "label": "★ 本栋≤33层 且 ≤2梯4户(秒等电梯)"
+      },
+      {
+        "value": "NO_SUPER",
+        "label": "本栋≤33层标准高层 (拒40层+超高层)"
+      },
+      {
+        "value": "SUPER_HIGH",
+        "label": "本栋≥40层超高层新规盘"
+      }
+    ]
+  }
+}
