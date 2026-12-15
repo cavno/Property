@@ -14,8 +14,15 @@ const pct = z.number().min(0).max(100);
 const score = z.number().int().min(0).max(100);
 
 // ---------- 片区 ----------
-export const ZoneId = z.enum(["bantian", "baigelong", "shuijing", "dayun", "jingtian"]);
-export const ZoneName = z.enum(["坂田片区", "布吉百鸽笼", "水径/石芽岭", "龙岗大运", "福田景田"]);
+// 片区可由 AI 引擎新增，所以不用固定枚举；id 用英文小写短名
+export const ZoneId = z.string().regex(/^[a-z][a-z0-9-]*$/);
+export const ZoneName = z.string().min(2);
+
+// 每条记录的来源与更新时间（AI 引擎写入；V12 迁移来的数据没有）
+const Provenance = {
+  updatedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  sources: z.array(z.string()).optional(),
+};
 
 const Bullet = z.object({ label: z.string(), text: z.string().min(1) });
 
@@ -26,6 +33,7 @@ export const Zone = z.object({
   order: z.number().int(),
   priceCeiling: z.object({ min: z.number().positive(), max: z.number().positive(), unit: z.literal("万/㎡") }),
   highlights: z.array(Bullet).min(1),
+  ...Provenance,
 });
 
 export const ZonesFile = z.object({
@@ -63,6 +71,7 @@ export const School = z.object({
   middleTierCode: StageTier,
   middleTierLabel: z.string(),
   middleDesc: z.string(),
+  ...Provenance,
 });
 
 export const SchoolsFile = z.object({
@@ -128,6 +137,7 @@ export const Community = z.object({
   middleTierBadge: z.string(),
   isDualT1: z.boolean(),
   schoolTierSummary: z.string(),
+  ...Provenance,
 });
 
 export const CommunitiesFile = z.object({ _meta: Meta, communities: z.array(Community) });
@@ -162,6 +172,7 @@ export const Unit = z.object({
   arterialDistMeters: z.number().nonnegative(),
   acousticGrade: z.enum(["ABSOLUTE_QUIET", "INNER_CANYON_ECHO", "SUB_ROAD", "MAIN_ROAD"]),
   echoNote: z.string().optional(),
+  ...Provenance,
 });
 
 export const UnitsFile = z.object({
@@ -212,6 +223,7 @@ export function crossCheck(d: Dataset): string[] {
   const schoolById = new Map(d.schools.schools.map((s) => [s.id, s]));
   const commById = new Map(d.communities.communities.map((c) => [c.id, c]));
   dup(d.zones.zones.map((z) => z.id), "片区");
+  dup(d.zones.zones.map((z) => z.name), "片区名称");
   dup(d.schools.schools.map((s) => s.id), "学区");
   dup(d.communities.communities.map((c) => c.id), "楼盘");
   dup(d.units.units.map((u) => u.id), "户号");

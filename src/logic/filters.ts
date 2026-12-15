@@ -191,6 +191,8 @@ export function dynamicOptions(key: string, f: Filters, d: Data): Option[] {
 }
 
 export function optionsFor(def: FilterDef, f: Filters, d: Data): Option[] {
+  // 片区随数据增减（AI 引擎可新增片区），不再用 V12 写死的选项
+  if (def.key === "zone") return d.zones.map((z) => ({ value: z.name, label: z.name }));
   return def.key === "project" || def.key === "building" ? dynamicOptions(def.key, f, d) : staticOptions(def);
 }
 

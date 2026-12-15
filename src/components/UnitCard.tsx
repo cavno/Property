@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { data, type Unit } from "../data";
 import { useApp } from "../state/AppState";
-import { Card, SLink, Tag, TierBadge, plain } from "./ui";
+import { Card, Provenance, SLink, Tag, TierBadge, plain } from "./ui";
 
 const NOISE_TONE = { QUIET: "green", SUB_ROAD: "amber", MAIN_ROAD: "rose" } as const;
 
@@ -79,6 +79,7 @@ export function UnitCard({ unit: u, score, rank, showCommunity = true, dimmed }:
           <p>{u.unitCommNoiseCheck}</p>
           <p>🏢 本栋 {u.bldgFloors} 层 · {u.bldgElevator} · 得房率 {u.usableRateNum}%</p>
           <ScoreBars scores={u.scores} />
+          <Provenance updatedAt={u.updatedAt} sources={u.sources} />
         </div>
       )}
     </Card>

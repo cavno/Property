@@ -24,6 +24,17 @@ npm run build         # 校验数据、类型检查、打包到 dist/
 npm run validate      # 只校验 data/*.json
 ```
 
+## 用 AI 更新数据
+
+```bash
+npm run ai -- add-community <楼盘名> --zone <片区>
+npm run ai -- add-zone <片区名>
+npm run ai -- update-prices [楼盘名 ...]
+npm run ai -- update-schools [学区id ...]
+```
+
+AI（Antigravity CLI）联网查资料后生成改动草稿，校验通过、你确认后才写入。安装与使用详见 [docs/AI更新引擎.md](docs/AI更新引擎.md)。
+
 ## 目录
 
 - `data/`：全部数据，唯一数据源。改数据后跑 `npm run validate`。
@@ -31,6 +42,7 @@ npm run validate      # 只校验 data/*.json
 - `src/logic/`：筛选与评分（纯函数，从 V12 原样移植）。
 - `src/state/AppState.tsx`：网址参数 ↔ 应用状态。
 - `src/pages/`、`src/components/`：界面。
+- `scripts/ai/`、`ai/prompts/`：AI 更新引擎与提示词模板。
 - `tests/parity.test.ts`：直接运行 `legacy/V12.html` 里的原版函数，与新版在默认条件、每个选项、500 组随机组合下逐条比对。
 - `legacy/V12.html`：原版单页存档。
 - `docs/信息架构.md`：数据拆分与页面结构设计。

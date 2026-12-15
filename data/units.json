@@ -1165,10 +1165,6 @@
       "usableArea": 79.1,
       "orientation": "正南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 210,
-      "bldgFloors": 18,
-      "bldgElevator": "1梯2户 / 2梯4户",
       "noiseLabel": "★ 真极致静谧 · 内园且距干道210m",
       "roadDistMeters": "位于景田棋盘支路内侧，距北环大道超450米、距红荔西路超350米、距新洲路约210米",
       "specialNoise": "无铁路/无高架/无货车干道，18层小高层被百年大树环绕（实测约39~42dB）",
@@ -1186,7 +1182,11 @@
       },
       "unitResettleCheck": "🏆 100%纯商品房净地社区（0回迁0保障）",
       "unitVillageCheck": "🏆 福田中心政商住区，方圆800米零城中村",
-      "unitCommNoiseCheck": "✅ 二/三期内园楼座无餐饮底商油烟"
+      "unitCommNoiseCheck": "✅ 二/三期内园楼座无餐饮底商油烟",
+      "bldgFloors": 18,
+      "bldgElevator": "1梯2户 / 2梯4户",
+      "arterialDistMeters": 210,
+      "acousticGrade": "ABSOLUTE_QUIET"
     },
     {
       "id": "jt-tianjian-3-122",
@@ -1201,10 +1201,6 @@
       "usableArea": 100,
       "orientation": "东南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 230,
-      "bldgFloors": 40,
-      "bldgElevator": "2梯3户 (专梯入户)",
       "noiseLabel": "★ 真极致静谧 · 距干道230m+三玻隔音",
       "roadDistMeters": "位于景田路与莲花路内侧，距北环大道超600米、距新洲路主干道约230米",
       "specialNoise": "无铁路/高架，配顶豪级三玻两腔系统窗，室内极静（约38~41dB）",
@@ -1222,7 +1218,11 @@
       },
       "unitResettleCheck": "🏆 北庐组团100%纯大户商品房",
       "unitVillageCheck": "🏆 香蜜湖与莲花山之间，零城中村顶豪界面",
-      "unitCommNoiseCheck": "🏆 纯高定会所架空层，0底商油烟"
+      "unitCommNoiseCheck": "🏆 纯高定会所架空层，0底商油烟",
+      "bldgFloors": 40,
+      "bldgElevator": "2梯3户 (专梯入户)",
+      "arterialDistMeters": 230,
+      "acousticGrade": "ABSOLUTE_QUIET"
     },
     {
       "id": "jt-tianran-2-102",
@@ -1237,10 +1237,6 @@
       "usableArea": 87.7,
       "orientation": "正南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "INNER_CANYON_ECHO",
-      "arterialDistMeters": 145,
-      "bldgFloors": 27,
-      "bldgElevator": "2梯3户 / 2梯4户",
       "noiseLabel": "内园安静 · 距北环辅路约145m",
       "roadDistMeters": "虽朝向社区中央大花园不临街，但小区北外围距北环大道约145米（由北排1栋遮挡）",
       "specialNoise": "属于典型围合式小区：2/3栋看内园无直射噪音，但高区夜间开窗有轻微远端北环大道低频背景声（约46dB，关窗36dB）",
@@ -1258,7 +1254,11 @@
       },
       "unitResettleCheck": "🏆 100%纯商品房净地（0回迁0保障）",
       "unitVillageCheck": "🏆 紧邻福外校区，零城中村",
-      "unitCommNoiseCheck": "✅ 全架空层围合花园，无底商油烟"
+      "unitCommNoiseCheck": "✅ 全架空层围合花园，无底商油烟",
+      "bldgFloors": 27,
+      "bldgElevator": "2梯3户 / 2梯4户",
+      "arterialDistMeters": 145,
+      "acousticGrade": "INNER_CANYON_ECHO"
     },
     {
       "id": "jt-xiangming-2-80",
@@ -1273,10 +1273,6 @@
       "usableArea": 67.2,
       "orientation": "东南",
       "noiseLevel": "SUB_ROAD",
-      "acousticGrade": "SUB_ROAD",
-      "arterialDistMeters": 95,
-      "bldgFloors": 28,
-      "bldgElevator": "2梯5户",
       "noiseLabel": "临景田支路 · 距新洲路约95m",
       "roadDistMeters": "朝向空中花园与景田内街，距新洲路主干道约95米",
       "specialNoise": "无铁路/高架，日间有温和市政街区车流声（约49~52dB）",
@@ -1294,7 +1290,11 @@
       },
       "unitResettleCheck": "🏆 100%纯商品房（0回迁0保障）",
       "unitVillageCheck": "🏆 景田中心街区，零城中村",
-      "unitCommNoiseCheck": "⚠️ 裙楼带银行与便民商铺，建议选8层以上"
+      "unitCommNoiseCheck": "⚠️ 裙楼带银行与便民商铺，建议选8层以上",
+      "bldgFloors": 28,
+      "bldgElevator": "2梯5户",
+      "arterialDistMeters": 95,
+      "acousticGrade": "SUB_ROAD"
     },
     {
       "id": "cohl-jz-139-4b3w",
@@ -1309,10 +1309,6 @@
       "usableArea": 132.1,
       "orientation": "东南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 165,
-      "bldgFloors": 31,
-      "bldgElevator": "2梯4户",
       "noiseLabel": "★ 真极致静谧 · 31层2梯4户央座",
       "roadDistMeters": "位于社区正中央，距黄阁路主干道约165米",
       "specialNoise": "无铁路/高架，全屋配三玻两腔豪宅级隔音系统（室内≤38dB）",
@@ -1330,7 +1326,11 @@
       },
       "unitResettleCheck": "🏆 2024纯招拍挂净地：0回迁房、0保障房",
       "unitVillageCheck": "🏆 大运天地商圈旁，方圆800米零城中村",
-      "unitCommNoiseCheck": "🏆 100%纯住宅会所架空层，零底商油烟"
+      "unitCommNoiseCheck": "🏆 100%纯住宅会所架空层，零底商油烟",
+      "bldgFloors": 31,
+      "bldgElevator": "2梯4户",
+      "arterialDistMeters": 165,
+      "acousticGrade": "ABSOLUTE_QUIET"
     },
     {
       "id": "vanke-3-112-4b",
@@ -1345,10 +1345,6 @@
       "usableArea": 94.1,
       "orientation": "正南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 195,
-      "bldgFloors": 33,
-      "bldgElevator": "2梯4户",
       "noiseLabel": "★ 真极致静谧 · 距布龙路195m",
       "roadDistMeters": "深居三期中央园林，距布龙路主干道约195米",
       "specialNoise": "无铁路/高架，南北双阳台穿堂风极静（约41~44dB）",
@@ -1366,7 +1362,11 @@
       },
       "unitResettleCheck": "🏆 三期全盘0村民回迁房、0保障房",
       "unitVillageCheck": "🏆 北靠银湖山与体育公园，完全隔绝城中村",
-      "unitCommNoiseCheck": "🏆 纯架空层泛会所0底商油烟"
+      "unitCommNoiseCheck": "🏆 纯架空层泛会所0底商油烟",
+      "bldgFloors": 33,
+      "bldgElevator": "2梯4户",
+      "arterialDistMeters": 195,
+      "acousticGrade": "ABSOLUTE_QUIET"
     },
     {
       "id": "horoy-6-118-4b",
@@ -1381,10 +1381,6 @@
       "usableArea": 101.5,
       "orientation": "正南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 225,
-      "bldgFloors": 32,
-      "bldgElevator": "2梯4户",
       "noiseLabel": "★ 真极致静谧 · 背山面水距干道225m",
       "roadDistMeters": "距北侧布龙路长达225米，南靠三联山体公园",
       "specialNoise": "无任何干道/高架/铁路干扰，实测≤41dB全片区最静楼王",
@@ -1402,7 +1398,11 @@
       },
       "unitResettleCheck": "🏆 全盘0村民回迁房、0保障房",
       "unitVillageCheck": "🏆 南靠山体公园、高台地物理隔绝民房",
-      "unitCommNoiseCheck": "🏆 纯住宅高台架空层0底商油烟"
+      "unitCommNoiseCheck": "🏆 纯住宅高台架空层0底商油烟",
+      "bldgFloors": 32,
+      "bldgElevator": "2梯4户",
+      "arterialDistMeters": 225,
+      "acousticGrade": "ABSOLUTE_QUIET"
     },
     {
       "id": "tefa-3-114-4b",
@@ -1417,10 +1417,6 @@
       "usableArea": 111.7,
       "orientation": "东南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "INNER_CANYON_ECHO",
-      "arterialDistMeters": 130,
-      "bldgFloors": 46,
-      "bldgElevator": "3梯5户",
       "noiseLabel": "内园安静 · 距盛宝路130m/铁路180m",
       "roadDistMeters": "位于小区正中央3栋，距盛宝路约130米、距北侧铁路约180米",
       "specialNoise": "虽朝内园不临街，但高区开窗有轻微远端干道/轨道低频背景声（关窗36dB）",
@@ -1438,7 +1434,11 @@
       },
       "unitResettleCheck": "🚨 3栋本栋为纯商品房，但小区整体含约42%回迁/保障房",
       "unitVillageCheck": "⚠️ 周边处于工业区旧改过渡阶段",
-      "unitCommNoiseCheck": "✅ 3栋中央纯架空层无底商油烟"
+      "unitCommNoiseCheck": "✅ 3栋中央纯架空层无底商油烟",
+      "bldgFloors": 46,
+      "bldgElevator": "3梯5户",
+      "arterialDistMeters": 130,
+      "acousticGrade": "INNER_CANYON_ECHO"
     },
     {
       "id": "bt-xinyi-5-113-4b",
@@ -1453,10 +1453,6 @@
       "usableArea": 97.8,
       "orientation": "正南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 215,
-      "bldgFloors": 32,
-      "bldgElevator": "2梯4户",
       "noiseLabel": "★ 真极致静谧 · 百米楼距距干道215m",
       "roadDistMeters": "深居五期中心大花园，距五和大道约215米、距吉华路约190米",
       "specialNoise": "无铁路/高架，百米楼距中心泳池园林极静（≤41dB）",
@@ -1474,7 +1470,11 @@
       },
       "unitResettleCheck": "✅ 五期独立围合100%纯商品房（0回迁）",
       "unitVillageCheck": "✅ 百米楼距皇家园林中央，零民房视野干扰",
-      "unitCommNoiseCheck": "✅ 中央纯住架空层0底商油烟"
+      "unitCommNoiseCheck": "✅ 中央纯住架空层0底商油烟",
+      "bldgFloors": 32,
+      "bldgElevator": "2梯4户",
+      "arterialDistMeters": 215,
+      "acousticGrade": "ABSOLUTE_QUIET"
     },
     {
       "id": "bgl-longmen-2-112-4b",
@@ -1489,10 +1489,6 @@
       "usableArea": 98.6,
       "orientation": "东南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "INNER_CANYON_ECHO",
-      "arterialDistMeters": 125,
-      "bldgFloors": 44,
-      "bldgElevator": "3梯5户",
       "noiseLabel": "内园安静 · 距罗岗路125m",
       "roadDistMeters": "朝向半山园林内侧，距外围罗岗路约125米",
       "specialNoise": "全新精装双层中空LOW-E隔音窗，室内安静",
@@ -1510,7 +1506,11 @@
       },
       "unitResettleCheck": "✅ 0公租房，2栋以纯商品房改善买家为主",
       "unitVillageCheck": "🏆 万象汇与半山公园现代界面，无城中村",
-      "unitCommNoiseCheck": "✅ 内园无重餐饮底商油烟"
+      "unitCommNoiseCheck": "✅ 内园无重餐饮底商油烟",
+      "bldgFloors": 44,
+      "bldgElevator": "3梯5户",
+      "arterialDistMeters": 125,
+      "acousticGrade": "INNER_CANYON_ECHO"
     },
     {
       "id": "szt-yyj-115-4b",
@@ -1525,10 +1525,6 @@
       "usableArea": 103.5,
       "orientation": "东南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "INNER_CANYON_ECHO",
-      "arterialDistMeters": 135,
-      "bldgFloors": 32,
-      "bldgElevator": "2梯5户",
       "noiseLabel": "空中花园内侧 · 32层非超高层",
       "roadDistMeters": "1栋3单元仅32层(全盘唯一非超高层单元)，朝空中花园内院，距龙岗大道约135米",
       "specialNoise": "深铁高标隔音窗，避开大道直射噪音",
@@ -1546,7 +1542,11 @@
       },
       "unitResettleCheck": "✅ 招拍挂TOD净地：全盘0村民回迁房",
       "unitVillageCheck": "🏆 大运枢纽核心，零城中村",
-      "unitCommNoiseCheck": "🏆 空中花园物理隔离底部商业MALL"
+      "unitCommNoiseCheck": "🏆 空中花园物理隔离底部商业MALL",
+      "bldgFloors": 32,
+      "bldgElevator": "2梯5户",
+      "arterialDistMeters": 135,
+      "acousticGrade": "INNER_CANYON_ECHO"
     },
     {
       "id": "galaxy-5-122-3p1",
@@ -1561,10 +1561,6 @@
       "usableArea": 107.4,
       "orientation": "正南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 235,
-      "bldgFloors": 31,
-      "bldgElevator": "2梯4户",
       "noiseLabel": "★ 真极致静谧 · 俯瞰别墅距干道235m",
       "roadDistMeters": "南向跨越联排别墅区，距龙岗大道及黄阁南路超235米",
       "specialNoise": "无任何遮挡与干道噪音，实测≤40dB",
@@ -1582,7 +1578,11 @@
       },
       "unitResettleCheck": "🏆 全盘0回迁房、0保障房（纯商品房+别墅）",
       "unitVillageCheck": "🏆 山姆商圈核心，方圆600米零城中村",
-      "unitCommNoiseCheck": "🏆 纯住宅0底商油烟"
+      "unitCommNoiseCheck": "🏆 纯住宅0底商油烟",
+      "bldgFloors": 31,
+      "bldgElevator": "2梯4户",
+      "arterialDistMeters": 235,
+      "acousticGrade": "ABSOLUTE_QUIET"
     },
     {
       "id": "jt-suibao-2-115-4b",
@@ -1597,10 +1597,6 @@
       "usableArea": 97.8,
       "orientation": "东南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "INNER_CANYON_ECHO",
-      "arterialDistMeters": 140,
-      "bldgFloors": 45,
-      "bldgElevator": "3梯4户",
       "noiseLabel": "空中花园内园 · 距主干道140m",
       "roadDistMeters": "位于空中花园内侧，距北环/红岭路约140米",
       "specialNoise": "配高规格双层中空隔音幕墙，室内静谧",
@@ -1618,7 +1614,11 @@
       },
       "unitResettleCheck": "✅ 商业与住宅分区独立，无村民握手楼回迁",
       "unitVillageCheck": "🏆 福田中心界面，零城中村",
-      "unitCommNoiseCheck": "✅ 空中花园隔离底部盒马MALL"
+      "unitCommNoiseCheck": "✅ 空中花园隔离底部盒马MALL",
+      "bldgFloors": 45,
+      "bldgElevator": "3梯4户",
+      "arterialDistMeters": 140,
+      "acousticGrade": "INNER_CANYON_ECHO"
     },
     {
       "id": "jt-vanke-3-116-4b",
@@ -1633,10 +1633,6 @@
       "usableArea": 100.9,
       "orientation": "正南",
       "noiseLevel": "QUIET",
-      "acousticGrade": "ABSOLUTE_QUIET",
-      "arterialDistMeters": 215,
-      "bldgFloors": 18,
-      "bldgElevator": "1梯2户 (稀缺小高层板楼)",
       "noiseLabel": "★ 真极致静谧 · 18层1梯2户距干道215m",
       "roadDistMeters": "位于景田内街花园中央，距新洲路主干道超215米",
       "specialNoise": "无任何干道/高架噪音，18层1梯2户南北对流（≤40dB）",
@@ -1654,7 +1650,11 @@
       },
       "unitResettleCheck": "🏆 100%纯商品房净地（0回迁0保障）",
       "unitVillageCheck": "🏆 景田政商核心，零城中村",
-      "unitCommNoiseCheck": "✅ 花园中央板楼0底商油烟"
+      "unitCommNoiseCheck": "✅ 花园中央板楼0底商油烟",
+      "bldgFloors": 18,
+      "bldgElevator": "1梯2户 (稀缺小高层板楼)",
+      "arterialDistMeters": 215,
+      "acousticGrade": "ABSOLUTE_QUIET"
     }
   ],
   "defaultCompareIds": [

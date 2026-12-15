@@ -47,4 +47,6 @@ export const glossary = glossaryJson.sections;
 export const defaultCompareIds = unitsJson.defaultCompareIds;
 export const weightConfig = configJson.weights as { key: WeightKey; label: string; min: number; max: number; default: number }[];
 export const filterOptionsRaw = configJson.filterOptions as Record<string, { value: string; label: string; default?: boolean }[]>;
-export const dataMeta = unitsJson._meta;
+/** 各数据文件中最近一次更新日期（AI 引擎写入 _meta.updatedAt；没有则用原始数据年份） */
+const metas = [zonesJson._meta, schoolsJson._meta, communitiesJson._meta, unitsJson._meta] as { updatedAt?: string; dataAsOf: string }[];
+export const dataUpdatedAt = metas.map((m) => m.updatedAt).filter(Boolean).sort().at(-1) ?? metas[0].dataAsOf;
