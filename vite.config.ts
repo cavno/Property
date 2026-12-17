@@ -16,8 +16,8 @@ export default defineConfig({
         short_name: "置业决策",
         description: "多片区 × 学区梯队 × 户号联动的购房决策工具",
         lang: "zh-CN",
-        theme_color: "#4f46e5",
-        background_color: "#f8fafc",
+        theme_color: "#faf9f5",
+        background_color: "#faf9f5",
         display: "standalone",
         start_url: "./",
         icons: [

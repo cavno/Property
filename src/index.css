@@ -1,11 +1,39 @@
 @import "tailwindcss";
 
+/* 配色与字体取自 cavno.org：暖米白纸面、墨黑文字、珊瑚色点缀、衬线标题 */
 @theme {
-  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --color-paper: #faf9f5;
+  --color-panel: #f0eee6;
+  --color-card: #ffffff;
+  --color-ink: #141413;
+  --color-ink-2: #63615b;
+  --color-ink-3: #8f8c83;
+  --color-line: #e3e0d5;
+  --color-line-2: #cfccc0;
+  --color-coral: #d97757;
+  --color-coral-deep: #c15f3c;
+  --color-coral-soft: #f6e4db;
+  --color-olive: #5f7046;
+  --color-olive-soft: #e9ebdd;
+  --color-ochre: #9a7429;
+  --color-ochre-soft: #f3ebd8;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --radius-l: 20px;
+  --radius-m: 16px;
+  --radius-s: 10px;
+  --shadow-pop: 0 16px 40px rgba(20, 20, 19, 0.08);
 }
 
 html { -webkit-tap-highlight-color: transparent; }
-body { @apply text-slate-800 antialiased; }
+body { @apply bg-paper font-sans text-ink antialiased; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+
+/* cavno 式小标题：等宽小写字母 + 珊瑚圆点 */
+.eyebrow { @apply flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] text-ink-2 uppercase; }
+.eyebrow::before { content: ""; @apply inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-coral; }
