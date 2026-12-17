@@ -18,29 +18,33 @@ export default function CommunityDetail() {
 
   return (
     <>
-      <PageHeader back title={c.name} subtitle={`${c.zone} · ${c.isNewBuild ? "新房" : "二手"} · ${c.buildYear} · ${c.propertyInfo}`} />
+      <PageHeader back eyebrow={`Community · ${c.zone}`} title={c.name} subtitle={`${c.zone} · ${c.isNewBuild ? "新房" : "二手"} · ${c.buildYear} · ${c.propertyInfo}`} />
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_380px] lg:items-start lg:gap-8">
+      <div>
 
-      <Card className="p-4">
-        <p className="text-sm leading-relaxed text-slate-700">{c.tenYearBeta}</p>
-        <p className="mt-2 text-xs text-slate-500">{c.priceCeilingVerify}</p>
+      <Card className="p-4 lg:p-6">
+        <p className="text-sm leading-relaxed text-ink-2 lg:font-serif lg:text-lg lg:leading-relaxed lg:text-ink">{c.tenYearBeta}</p>
+        <p className="mt-2 text-xs text-ink-2">{c.priceCeilingVerify}</p>
         <Provenance updatedAt={c.updatedAt} sources={c.sources} />
       </Card>
 
       <SectionTitle>户号（{units.length}）</SectionTitle>
-      <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3 lg:gap-4">
         {units.map((r) => (
           <UnitCard key={r.unit.id} unit={r.unit} score={r.score} showCommunity={false} dimmed={!passing.has(r.unit.id)} />
         ))}
       </div>
-      {units.some((r) => !passing.has(r.unit.id)) && <p className="mt-1.5 text-[11px] text-slate-400">灰色为不符合当前筛选条件的户号</p>}
+      {units.some((r) => !passing.has(r.unit.id)) && <p className="mt-1.5 text-[11px] text-ink-3">灰色为不符合当前筛选条件的户号</p>}
+      </div>
+      <aside className="lg:-mt-12 lg:[&_dl]:grid-cols-1">
 
-      <SectionTitle right={<SLink to={`/school/${s.id}`} className="text-xs text-indigo-600">学区详情 ›</SLink>}>对口学区</SectionTitle>
+      <SectionTitle right={<SLink to={`/school/${s.id}`} className="text-xs text-coral-deep">学区详情 ›</SLink>}>对口学区</SectionTitle>
       <Card className="p-4">
         <div className="flex items-center gap-2">
           <TierBadge code={c.schoolTierCode} dual={c.isDualT1} />
           <span className="font-semibold">{s.shortName}</span>
         </div>
-        <p className="mt-1 text-xs text-slate-500">{c.schoolTierSummary}</p>
+        <p className="mt-1 text-xs text-ink-2">{c.schoolTierSummary}</p>
         <div className="mt-3">
           <Facts
             items={[
@@ -95,10 +99,12 @@ export default function CommunityDetail() {
         />
       </Card>
 
-      <SectionTitle right={<SLink to={`/zone/${zone.id}`} className="text-xs text-indigo-600">片区详情 ›</SLink>}>所在片区</SectionTitle>
+      <SectionTitle right={<SLink to={`/zone/${zone.id}`} className="text-xs text-coral-deep">片区详情 ›</SLink>}>所在片区</SectionTitle>
       <Card className="p-4 text-sm">
         <b>{zone.title}</b> · 天花板 {zone.priceCeiling.min}~{zone.priceCeiling.max} 万/㎡
       </Card>
+      </aside>
+      </div>
     </>
   );
 }
